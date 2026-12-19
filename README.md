@@ -135,6 +135,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shubham-code-web/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Shubham-code-web/LeetCode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1882-process-tasks-using-servers](https://github.com/Shubham-code-web/LeetCode/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham-code-web/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Shubham-code-web/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Shubham-code-web/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubham-code-web/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -233,6 +234,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shubham-code-web/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shubham-code-web/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shubham-code-web/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham-code-web/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Shubham-code-web/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shubham-code-web/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubham-code-web/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -326,6 +328,7 @@
 | ------- |
 | [0283-move-zeroes](https://github.com/Shubham-code-web/LeetCode/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Shubham-code-web/LeetCode/tree/master/0295-find-median-from-data-stream) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham-code-web/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Shubham-code-web/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shubham-code-web/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Shubham-code-web/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
