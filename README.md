@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Shubham-code-web/LeetCode-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/Shubham-code-web/LeetCode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Shubham-code-web/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shubham-code-web/LeetCode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Shubham-code-web/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -651,4 +652,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shubham-code-web/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shubham-code-web/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
